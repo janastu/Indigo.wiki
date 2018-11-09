@@ -1,5 +1,5 @@
 Welcome to the Indigo wiki!
 
 * [Architecture](https://github.com/janastu/Indigo/wiki/Architecture)
-* Minutes of Meeting
+* [Minutes of Meeting](https://github.com/janastu/Indigo/wiki/Minutes-of-Meetings)
 * Tools and software
