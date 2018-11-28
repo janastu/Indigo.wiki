@@ -30,4 +30,18 @@ Below are the domain models and actions
     * Group
     * output = rss/atom/csv/json
   
+### Source transformation pipeline
+
+* Source function:
+    * Input => Any external source like RSS, Atom, File, Rest Api's
+    * Output => Let's call this Nodes for now
+
+* Transform function:
+    * Input => Nodes - each type of sources mentioned above will have a accompanying transform function
+    * Output => Processed node types - attached with functions (need to add more here)
+
+* Reducer function:
+    * Input => Processed node types from transform function and Schema
+    * Output => preferred types JSON, XML, HTML
+
 # 2. Lingo - 
