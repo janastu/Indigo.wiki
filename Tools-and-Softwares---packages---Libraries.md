@@ -7,5 +7,6 @@ Current libraries that are listed to test for testcases,
 * [Natural](https://github.com/NaturalNode/natural) - a nodejs lib for NLP
 * Elastic search for Indexing, searching and query
 * Analytics
+* [Diskover](https://github.com/shirosaidev/diskover) Elastick search file crawler with auto-index
 
 TODO: add the links to test cases and reports
